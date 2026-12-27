@@ -1,0 +1,5 @@
+if("$ENV{PIOENV}" STREQUAL "servo_test")
+    idf_component_register(SRCS "calibration/main_servo_test.c" INCLUDE_DIRS ".")
+else()
+    idf_component_register(SRCS "main.c" INCLUDE_DIRS ".")
+endif()
